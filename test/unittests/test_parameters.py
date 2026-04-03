@@ -523,6 +523,7 @@ class TestModuleFunctions(unittest.TestCase):
         os.remove("test_file.json")
         if yaml_loaded:
             os.remove("test_file.yaml")
+            os.remove("test_file.yml")
 
     def test__build_parameters_simple(self):
         P = build_parameters("test_file.simple")
